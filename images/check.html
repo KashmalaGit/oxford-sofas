@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  /* Add this CSS to your stylesheet or <style> tag */
+.wedding-sale-logo {
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 50px;
+  animation: pulse 2s infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.wedding-sale-logo:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px rgb(255, 255, 255);
+}
+
+/* Pulse animation: text gets smaller and larger repeatedly */
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* Start hidden and positioned above */
+.top-f {
+  opacity: 0;
+  transform: translateY(-50px);
+  transition: all 0.8s ease-out;
+  background-color: black;
+}
+
+/* When visible, slide to position */
+.top-f.visible {
+  opacity: 1;
+  transform: translateY(0.5);
+}
+
+
+</style>
+<body>
+  <!-- Add this inside your Navbar -->
+<div class="wedding-sale-logo">
+  Wedding Sale
+</div>
+<div class="top-f">hhhhh</div>
+
+</body>
+</html>
